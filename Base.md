@@ -18,3 +18,10 @@ Floating loading indicator
 ## `fun hideKeyboardFrom()`
 
 Hides the soft keyboard
+
+# Resource
+## `sealed class Resource<T>(val data: T?, val message: String?)`
+
+A Resource class wrapper to indicate a Success, an Error, or a Loading state
+
+ * **Parameters:** `T` — 
